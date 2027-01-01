@@ -2,7 +2,7 @@
 
 A desktop application built with Python, Tkinter and MySQL to manage student records.
 
-! [Student Management System] (sceenshotui.png)
+![Student Management System](sceenshotui.png)
 ## Features
 - Add new students
 - View all students
